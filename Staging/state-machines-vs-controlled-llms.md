@@ -1,6 +1,6 @@
 # State Machines, Fenced Models, and Frontier Drift: Why a Corkboard That Hums Matters
 
-**Author:** Borealis Serenity Hedling with assistance from Zero Prior Google Gemini session that coined the Corkboard that hums versus overselling it
+**Author:** Borealis Serenity Hedling with assistance from Zero Prior Google Gemini session that coined the term the "Corkboard that hums" versus overselling it
 **Date:** December 16, 2026  
 **Format:** Technical Note / Preprint Draft  
 
